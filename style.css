@@ -1,0 +1,200 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #1b2236;
+  background: #f6f5f1;
+}
+
+section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 70px 20px;
+  border-top: 1px solid #dcdad2;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+a {
+  color: #2b44d9;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  background: #f6f5f1;
+  border-bottom: 1px solid #dcdad2;
+  z-index: 10;
+}
+
+nav {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: #5d6577;
+}
+
+nav a:hover {
+  color: #1b2236;
+}
+
+img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+#home img {
+  max-width: 300px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.gallery-grid img {
+  height: 220px;
+}
+
+/* Home: text on the left, photo on the right */
+#home {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  border-top: none;
+}
+
+.home-text h1 {
+  font-size: 3rem;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.home-text p {
+  font-size: 1.2rem;
+  color: #5d6577;
+  margin-bottom: 24px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #2b44d9;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.btn:hover {
+  background: #1f33a8;
+}
+
+/* Cards for experience and projects */
+#experience article,
+#projects article {
+  background: white;
+  border: 1px solid #dcdad2;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+#experience article p:first-of-type {
+  color: #5d6577;
+  font-size: 0.9rem;
+}
+
+#projects article a {
+  margin-right: 14px;
+}
+
+/* Skills list */
+#skills ul {
+  padding-left: 20px;
+}
+
+#skills li {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 700px) {
+  #home {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .home-text h1 {
+    font-size: 2.2rem;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  nav {
+    justify-content: center;
+    gap: 14px;
+    font-size: 0.9rem;
+  }
+}
+
+body.dark {
+  background: #12151f;
+  color: #eceef5;
+}
+
+body.dark header {
+  background: #12151f;
+  border-color: #2c3348;
+}
+
+body.dark section {
+  border-color: #2c3348;
+}
+
+body.dark #experience article,
+body.dark #projects article {
+  background: #1b2030;
+  border-color: #2c3348;
+}
+
+body.dark .btn {
+  color: white;
+}
+
+#themeBtn {
+  padding: 6px 12px;
+  border: 1px solid #dcdad2;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+#home img {
+  aspect-ratio: 4 / 5;
+  object-position: top;
+}
